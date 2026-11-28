@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T00:46:46+00:00",
+  "actualizado": "2026-11-28T14:40:51+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -17,7 +17,7 @@
             "empate": 22,
             "visitante": 17,
             "mas_2_5": 52,
-            "ambos_marcan": 49,
+            "ambos_marcan": 50,
             "goles_esperados": {
               "local": 1.89,
               "visitante": 0.87
@@ -118,7 +118,7 @@
             "mas_2_5": 43,
             "ambos_marcan": 49,
             "goles_esperados": {
-              "local": 1.09,
+              "local": 1.1,
               "visitante": 1.32
             },
             "marcadores": [
@@ -383,7 +383,7 @@
             "ambos_marcan": 45,
             "goles_esperados": {
               "local": 1.53,
-              "visitante": 0.84
+              "visitante": 0.85
             },
             "marcadores": [
               {
@@ -421,7 +421,7 @@
             "marcadores": [
               {
                 "resultado": "2-1",
-                "prob": 8.7
+                "prob": 8.8
               },
               {
                 "resultado": "3-1",
@@ -454,7 +454,7 @@
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 12.3
+                "prob": 12.2
               },
               {
                 "resultado": "1-0",
@@ -574,8 +574,8 @@
           "escudo_local": "https://crests.football-data.org/bournemouth.png",
           "escudo_visitante": "https://crests.football-data.org/397.png",
           "prob": {
-            "local": 36,
-            "empate": 26,
+            "local": 37,
+            "empate": 25,
             "visitante": 38,
             "mas_2_5": 53,
             "ambos_marcan": 57,
@@ -614,7 +614,7 @@
             "ambos_marcan": 39,
             "goles_esperados": {
               "local": 1.31,
-              "visitante": 0.77
+              "visitante": 0.78
             },
             "marcadores": [
               {
@@ -679,7 +679,7 @@
             "mas_2_5": 65,
             "ambos_marcan": 66,
             "goles_esperados": {
-              "local": 1.82,
+              "local": 1.83,
               "visitante": 1.52
             },
             "marcadores": [
@@ -812,7 +812,7 @@
             "ambos_marcan": 52,
             "goles_esperados": {
               "local": 1.05,
-              "visitante": 1.62
+              "visitante": 1.61
             },
             "marcadores": [
               {
@@ -842,7 +842,7 @@
             "empate": 23,
             "visitante": 24,
             "mas_2_5": 59,
-            "ambos_marcan": 59,
+            "ambos_marcan": 58,
             "goles_esperados": {
               "local": 1.86,
               "visitante": 1.18
@@ -878,7 +878,7 @@
             "ambos_marcan": 47,
             "goles_esperados": {
               "local": 1.62,
-              "visitante": 0.89
+              "visitante": 0.9
             },
             "marcadores": [
               {
@@ -969,39 +969,6 @@
       "nombre": "LaLiga",
       "partidos": [
         {
-          "id": 564760,
-          "fecha_utc": "2026-11-28T13:00:00Z",
-          "local": "Real Betis",
-          "visitante": "Rayo Vallecano",
-          "escudo_local": "https://crests.football-data.org/90.png",
-          "escudo_visitante": "https://crests.football-data.org/87.png",
-          "prob": {
-            "local": 57,
-            "empate": 22,
-            "visitante": 21,
-            "mas_2_5": 57,
-            "ambos_marcan": 56,
-            "goles_esperados": {
-              "local": 1.92,
-              "visitante": 1.06
-            },
-            "marcadores": [
-              {
-                "resultado": "1-1",
-                "prob": 10.4
-              },
-              {
-                "resultado": "2-1",
-                "prob": 9.9
-              },
-              {
-                "resultado": "1-0",
-                "prob": 9.8
-              }
-            ]
-          }
-        },
-        {
           "id": 564767,
           "fecha_utc": "2026-11-28T15:15:00Z",
           "local": "Málaga",
@@ -1049,7 +1016,7 @@
             "ambos_marcan": 49,
             "goles_esperados": {
               "local": 0.94,
-              "visitante": 1.63
+              "visitante": 1.64
             },
             "marcadores": [
               {
@@ -1289,7 +1256,7 @@
               },
               {
                 "resultado": "1-1",
-                "prob": 8.6
+                "prob": 8.7
               },
               {
                 "resultado": "0-2",
@@ -1520,7 +1487,7 @@
               },
               {
                 "resultado": "1-0",
-                "prob": 10.1
+                "prob": 10.0
               },
               {
                 "resultado": "0-1",
@@ -1538,8 +1505,8 @@
           "escudo_visitante": "https://crests.football-data.org/86.png",
           "prob": {
             "local": 26,
-            "empate": 26,
-            "visitante": 48,
+            "empate": 25,
+            "visitante": 49,
             "mas_2_5": 48,
             "ambos_marcan": 52,
             "goles_esperados": {
