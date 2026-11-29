@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T23:03:15+00:00",
+  "actualizado": "2026-11-29T04:19:42+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -1426,6 +1426,39 @@
               {
                 "resultado": "1-0",
                 "prob": 9.7
+              }
+            ]
+          }
+        },
+        {
+          "id": 564698,
+          "fecha_utc": "2026-12-09T19:00:00Z",
+          "local": "Rayo Vallecano",
+          "visitante": "Athletic",
+          "escudo_local": "https://crests.football-data.org/87.png",
+          "escudo_visitante": "https://crests.football-data.org/77.png",
+          "prob": {
+            "local": 32,
+            "empate": 26,
+            "visitante": 42,
+            "mas_2_5": 50,
+            "ambos_marcan": 54,
+            "goles_esperados": {
+              "local": 1.21,
+              "visitante": 1.44
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 12.3
+              },
+              {
+                "resultado": "0-1",
+                "prob": 10.1
+              },
+              {
+                "resultado": "1-2",
+                "prob": 8.9
               }
             ]
           }
