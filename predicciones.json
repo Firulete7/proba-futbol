@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T09:21:33+00:00",
+  "actualizado": "2026-12-04T19:59:49+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -20,7 +20,7 @@
             "ambos_marcan": 61,
             "goles_esperados": {
               "local": 1.45,
-              "visitante": 1.62
+              "visitante": 1.61
             },
             "marcadores": [
               {
@@ -330,7 +330,7 @@
               },
               {
                 "resultado": "0-0",
-                "prob": 12.9
+                "prob": 12.8
               }
             ]
           }
@@ -715,7 +715,7 @@
             "local": 42,
             "empate": 23,
             "visitante": 35,
-            "mas_2_5": 68,
+            "mas_2_5": 67,
             "ambos_marcan": 68,
             "goles_esperados": {
               "local": 1.83,
@@ -831,7 +831,7 @@
               },
               {
                 "resultado": "3-0",
-                "prob": 8.8
+                "prob": 8.7
               }
             ]
           }
@@ -1095,7 +1095,7 @@
               },
               {
                 "resultado": "0-1",
-                "prob": 8.5
+                "prob": 8.4
               }
             ]
           }
@@ -1108,8 +1108,8 @@
           "escudo_local": "https://crests.football-data.org/94.png",
           "escudo_visitante": "https://crests.football-data.org/87.png",
           "prob": {
-            "local": 48,
-            "empate": 24,
+            "local": 47,
+            "empate": 25,
             "visitante": 28,
             "mas_2_5": 52,
             "ambos_marcan": 54,
@@ -1148,7 +1148,7 @@
             "ambos_marcan": 62,
             "goles_esperados": {
               "local": 1.02,
-              "visitante": 3.57
+              "visitante": 3.56
             },
             "marcadores": [
               {
@@ -1180,7 +1180,7 @@
             "mas_2_5": 67,
             "ambos_marcan": 65,
             "goles_esperados": {
-              "local": 2.06,
+              "local": 2.05,
               "visitante": 1.37
             },
             "marcadores": [
@@ -1194,7 +1194,7 @@
               },
               {
                 "resultado": "2-0",
-                "prob": 6.9
+                "prob": 6.8
               }
             ]
           }
@@ -1223,7 +1223,7 @@
               },
               {
                 "resultado": "2-0",
-                "prob": 12.7
+                "prob": 12.6
               },
               {
                 "resultado": "1-1",
