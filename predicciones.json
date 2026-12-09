@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T17:21:14+00:00",
+  "actualizado": "2026-12-09T02:59:00+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -16,7 +16,7 @@
             "local": 38,
             "empate": 25,
             "visitante": 37,
-            "mas_2_5": 55,
+            "mas_2_5": 54,
             "ambos_marcan": 58,
             "goles_esperados": {
               "local": 1.45,
@@ -66,7 +66,7 @@
               },
               {
                 "resultado": "0-1",
-                "prob": 10.1
+                "prob": 10.2
               }
             ]
           }
@@ -118,7 +118,7 @@
             "mas_2_5": 68,
             "ambos_marcan": 66,
             "goles_esperados": {
-              "local": 2.15,
+              "local": 2.14,
               "visitante": 1.38
             },
             "marcadores": [
@@ -182,7 +182,7 @@
             "empate": 22,
             "visitante": 14,
             "mas_2_5": 46,
-            "ambos_marcan": 42,
+            "ambos_marcan": 43,
             "goles_esperados": {
               "local": 1.8,
               "visitante": 0.71
@@ -218,7 +218,7 @@
             "ambos_marcan": 46,
             "goles_esperados": {
               "local": 1.45,
-              "visitante": 0.9
+              "visitante": 0.91
             },
             "marcadores": [
               {
@@ -334,6 +334,171 @@
               }
             ]
           }
+        },
+        {
+          "id": 560695,
+          "fecha_utc": "2026-12-19T12:30:00Z",
+          "local": "Brentford",
+          "visitante": "Newcastle",
+          "escudo_local": "https://crests.football-data.org/402.png",
+          "escudo_visitante": "https://crests.football-data.org/67.png",
+          "prob": {
+            "local": 62,
+            "empate": 21,
+            "visitante": 17,
+            "mas_2_5": 52,
+            "ambos_marcan": 49,
+            "goles_esperados": {
+              "local": 1.9,
+              "visitante": 0.87
+            },
+            "marcadores": [
+              {
+                "resultado": "1-0",
+                "prob": 11.9
+              },
+              {
+                "resultado": "2-0",
+                "prob": 11.3
+              },
+              {
+                "resultado": "1-1",
+                "prob": 10.3
+              }
+            ]
+          }
+        },
+        {
+          "id": 560692,
+          "fecha_utc": "2026-12-19T15:00:00Z",
+          "local": "Leeds United",
+          "visitante": "Fulham",
+          "escudo_local": "https://crests.football-data.org/341.png",
+          "escudo_visitante": "https://crests.football-data.org/63.png",
+          "prob": {
+            "local": 54,
+            "empate": 26,
+            "visitante": 20,
+            "mas_2_5": 40,
+            "ambos_marcan": 43,
+            "goles_esperados": {
+              "local": 1.5,
+              "visitante": 0.79
+            },
+            "marcadores": [
+              {
+                "resultado": "1-0",
+                "prob": 15.1
+              },
+              {
+                "resultado": "1-1",
+                "prob": 12.0
+              },
+              {
+                "resultado": "2-0",
+                "prob": 11.4
+              }
+            ]
+          }
+        },
+        {
+          "id": 560696,
+          "fecha_utc": "2026-12-19T15:00:00Z",
+          "local": "Man City",
+          "visitante": "Hull City",
+          "escudo_local": "https://crests.football-data.org/65.png",
+          "escudo_visitante": "https://crests.football-data.org/322.png",
+          "prob": {
+            "local": 48,
+            "empate": 25,
+            "visitante": 27,
+            "mas_2_5": 51,
+            "ambos_marcan": 54,
+            "goles_esperados": {
+              "local": 1.58,
+              "visitante": 1.13
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 11.9
+              },
+              {
+                "resultado": "1-0",
+                "prob": 10.6
+              },
+              {
+                "resultado": "2-1",
+                "prob": 9.4
+              }
+            ]
+          }
+        },
+        {
+          "id": 560698,
+          "fecha_utc": "2026-12-19T15:00:00Z",
+          "local": "Bournemouth",
+          "visitante": "Coventry City",
+          "escudo_local": "https://crests.football-data.org/bournemouth.png",
+          "escudo_visitante": "https://crests.football-data.org/1076.png",
+          "prob": {
+            "local": 61,
+            "empate": 21,
+            "visitante": 18,
+            "mas_2_5": 57,
+            "ambos_marcan": 54,
+            "goles_esperados": {
+              "local": 2.01,
+              "visitante": 0.99
+            },
+            "marcadores": [
+              {
+                "resultado": "2-0",
+                "prob": 10.1
+              },
+              {
+                "resultado": "1-0",
+                "prob": 10.1
+              },
+              {
+                "resultado": "2-1",
+                "prob": 10.0
+              }
+            ]
+          }
+        },
+        {
+          "id": 560700,
+          "fecha_utc": "2026-12-19T17:30:00Z",
+          "local": "Liverpool",
+          "visitante": "Tottenham",
+          "escudo_local": "https://crests.football-data.org/64.png",
+          "escudo_visitante": "https://crests.football-data.org/73.png",
+          "prob": {
+            "local": 43,
+            "empate": 29,
+            "visitante": 28,
+            "mas_2_5": 38,
+            "ambos_marcan": 44,
+            "goles_esperados": {
+              "local": 1.25,
+              "visitante": 0.96
+            },
+            "marcadores": [
+              {
+                "resultado": "1-0",
+                "prob": 13.7
+              },
+              {
+                "resultado": "1-1",
+                "prob": 13.2
+              },
+              {
+                "resultado": "0-0",
+                "prob": 10.9
+              }
+            ]
+          }
         }
       ]
     },
@@ -383,8 +548,8 @@
           "escudo_visitante": "https://crests.football-data.org/559.png",
           "prob": {
             "local": 28,
-            "empate": 22,
-            "visitante": 50,
+            "empate": 23,
+            "visitante": 49,
             "mas_2_5": 61,
             "ambos_marcan": 61,
             "goles_esperados": {
@@ -482,8 +647,8 @@
           "escudo_visitante": "https://crests.football-data.org/81.png",
           "prob": {
             "local": 5,
-            "empate": 8,
-            "visitante": 87,
+            "empate": 9,
+            "visitante": 86,
             "mas_2_5": 87,
             "ambos_marcan": 63,
             "goles_esperados": {
@@ -616,7 +781,7 @@
             "local": 54,
             "empate": 23,
             "visitante": 23,
-            "mas_2_5": 54,
+            "mas_2_5": 55,
             "ambos_marcan": 55,
             "goles_esperados": {
               "local": 1.78,
@@ -700,6 +865,138 @@
               {
                 "resultado": "1-1",
                 "prob": 13.1
+              }
+            ]
+          }
+        },
+        {
+          "id": 564797,
+          "fecha_utc": "2026-12-19T13:00:00Z",
+          "local": "Sevilla FC",
+          "visitante": "Santander",
+          "escudo_local": "https://crests.football-data.org/559.png",
+          "escudo_visitante": "https://crests.football-data.org/5335.png",
+          "prob": {
+            "local": 60,
+            "empate": 18,
+            "visitante": 22,
+            "mas_2_5": 76,
+            "ambos_marcan": 72,
+            "goles_esperados": {
+              "local": 2.52,
+              "visitante": 1.51
+            },
+            "marcadores": [
+              {
+                "resultado": "2-1",
+                "prob": 8.6
+              },
+              {
+                "resultado": "3-1",
+                "prob": 7.2
+              },
+              {
+                "resultado": "1-1",
+                "prob": 6.8
+              }
+            ]
+          }
+        },
+        {
+          "id": 564791,
+          "fecha_utc": "2026-12-19T15:15:00Z",
+          "local": "Valencia",
+          "visitante": "Espanyol",
+          "escudo_local": "https://crests.football-data.org/95.png",
+          "escudo_visitante": "https://crests.football-data.org/80.png",
+          "prob": {
+            "local": 33,
+            "empate": 31,
+            "visitante": 36,
+            "mas_2_5": 32,
+            "ambos_marcan": 39,
+            "goles_esperados": {
+              "local": 0.96,
+              "visitante": 1.02
+            },
+            "marcadores": [
+              {
+                "resultado": "0-1",
+                "prob": 14.1
+              },
+              {
+                "resultado": "0-0",
+                "prob": 13.8
+              },
+              {
+                "resultado": "1-1",
+                "prob": 13.5
+              }
+            ]
+          }
+        },
+        {
+          "id": 564792,
+          "fecha_utc": "2026-12-19T17:30:00Z",
+          "local": "Osasuna",
+          "visitante": "Villarreal",
+          "escudo_local": "https://crests.football-data.org/79.png",
+          "escudo_visitante": "https://crests.football-data.org/94.png",
+          "prob": {
+            "local": 30,
+            "empate": 26,
+            "visitante": 44,
+            "mas_2_5": 50,
+            "ambos_marcan": 54,
+            "goles_esperados": {
+              "local": 1.18,
+              "visitante": 1.49
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 12.2
+              },
+              {
+                "resultado": "0-1",
+                "prob": 10.3
+              },
+              {
+                "resultado": "1-2",
+                "prob": 9.1
+              }
+            ]
+          }
+        },
+        {
+          "id": 564793,
+          "fecha_utc": "2026-12-19T20:00:00Z",
+          "local": "Barça",
+          "visitante": "Real Sociedad",
+          "escudo_local": "https://crests.football-data.org/81.png",
+          "escudo_visitante": "https://crests.football-data.org/92.png",
+          "prob": {
+            "local": 85,
+            "empate": 9,
+            "visitante": 6,
+            "mas_2_5": 90,
+            "ambos_marcan": 70,
+            "goles_esperados": {
+              "local": 4.16,
+              "visitante": 1.26
+            },
+            "marcadores": [
+              {
+                "resultado": "4-1",
+                "prob": 7.2
+              },
+              {
+                "resultado": "3-1",
+                "prob": 6.9
+              },
+              {
+                "resultado": "5-1",
+                "prob": 6.0
               }
             ]
           }
