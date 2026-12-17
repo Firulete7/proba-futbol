@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T20:31:08+00:00",
+  "actualizado": "2026-12-17T03:45:10+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -562,6 +562,105 @@
               {
                 "resultado": "1-2",
                 "prob": 8.1
+              }
+            ]
+          }
+        },
+        {
+          "id": 560706,
+          "fecha_utc": "2026-12-27T14:00:00Z",
+          "local": "Coventry City",
+          "visitante": "Chelsea",
+          "escudo_local": "https://crests.football-data.org/1076.png",
+          "escudo_visitante": "https://crests.football-data.org/61.png",
+          "prob": {
+            "local": 27,
+            "empate": 21,
+            "visitante": 52,
+            "mas_2_5": 74,
+            "ambos_marcan": 71,
+            "goles_esperados": {
+              "local": 1.6,
+              "visitante": 2.24
+            },
+            "marcadores": [
+              {
+                "resultado": "1-2",
+                "prob": 8.6
+              },
+              {
+                "resultado": "1-1",
+                "prob": 7.7
+              },
+              {
+                "resultado": "2-2",
+                "prob": 6.9
+              }
+            ]
+          }
+        },
+        {
+          "id": 560703,
+          "fecha_utc": "2026-12-27T16:30:00Z",
+          "local": "Man United",
+          "visitante": "Nottingham",
+          "escudo_local": "https://crests.football-data.org/66.png",
+          "escudo_visitante": "https://crests.football-data.org/351.png",
+          "prob": {
+            "local": 37,
+            "empate": 25,
+            "visitante": 38,
+            "mas_2_5": 54,
+            "ambos_marcan": 58,
+            "goles_esperados": {
+              "local": 1.41,
+              "visitante": 1.44
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 11.8
+              },
+              {
+                "resultado": "1-2",
+                "prob": 8.5
+              },
+              {
+                "resultado": "0-1",
+                "prob": 8.4
+              }
+            ]
+          }
+        },
+        {
+          "id": 560704,
+          "fecha_utc": "2026-12-27T19:00:00Z",
+          "local": "Crystal Palace",
+          "visitante": "Arsenal",
+          "escudo_local": "https://crests.football-data.org/354.png",
+          "escudo_visitante": "https://crests.football-data.org/57.png",
+          "prob": {
+            "local": 21,
+            "empate": 21,
+            "visitante": 58,
+            "mas_2_5": 62,
+            "ambos_marcan": 60,
+            "goles_esperados": {
+              "local": 1.15,
+              "visitante": 2.07
+            },
+            "marcadores": [
+              {
+                "resultado": "1-2",
+                "prob": 9.8
+              },
+              {
+                "resultado": "1-1",
+                "prob": 9.5
+              },
+              {
+                "resultado": "0-2",
+                "prob": 8.5
               }
             ]
           }
