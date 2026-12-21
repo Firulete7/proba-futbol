@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T20:52:24+00:00",
+  "actualizado": "2026-12-21T02:55:38+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -712,14 +712,14 @@
           "escudo_local": "https://crests.football-data.org/77.png",
           "escudo_visitante": "https://crests.football-data.org/90.png",
           "prob": {
-            "local": 48,
-            "empate": 23,
+            "local": 47,
+            "empate": 24,
             "visitante": 29,
             "mas_2_5": 58,
             "ambos_marcan": 60,
             "goles_esperados": {
-              "local": 1.73,
-              "visitante": 1.29
+              "local": 1.72,
+              "visitante": 1.3
             },
             "marcadores": [
               {
