@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T03:55:53+00:00",
+  "actualizado": "2026-12-24T12:54:30+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -115,7 +115,7 @@
             "local": 44,
             "empate": 28,
             "visitante": 28,
-            "mas_2_5": 41,
+            "mas_2_5": 40,
             "ambos_marcan": 46,
             "goles_esperados": {
               "local": 1.31,
@@ -679,7 +679,7 @@
             "mas_2_5": 44,
             "ambos_marcan": 42,
             "goles_esperados": {
-              "local": 1.68,
+              "local": 1.69,
               "visitante": 0.73
             },
             "marcadores": [
@@ -1180,7 +1180,7 @@
             "mas_2_5": 56,
             "ambos_marcan": 37,
             "goles_esperados": {
-              "local": 2.42,
+              "local": 2.43,
               "visitante": 0.52
             },
             "marcadores": [
