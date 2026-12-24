@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T22:22:21+00:00",
+  "actualizado": "2026-12-24T03:55:53+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -928,6 +928,72 @@
               }
             ]
           }
+        },
+        {
+          "id": 560728,
+          "fecha_utc": "2027-01-03T14:00:00Z",
+          "local": "Chelsea",
+          "visitante": "Newcastle",
+          "escudo_local": "https://crests.football-data.org/61.png",
+          "escudo_visitante": "https://crests.football-data.org/67.png",
+          "prob": {
+            "local": 41,
+            "empate": 23,
+            "visitante": 36,
+            "mas_2_5": 64,
+            "ambos_marcan": 65,
+            "goles_esperados": {
+              "local": 1.7,
+              "visitante": 1.6
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 10.1
+              },
+              {
+                "resultado": "2-1",
+                "prob": 8.5
+              },
+              {
+                "resultado": "1-2",
+                "prob": 8.0
+              }
+            ]
+          }
+        },
+        {
+          "id": 560731,
+          "fecha_utc": "2027-01-03T16:30:00Z",
+          "local": "Man City",
+          "visitante": "Tottenham",
+          "escudo_local": "https://crests.football-data.org/65.png",
+          "escudo_visitante": "https://crests.football-data.org/73.png",
+          "prob": {
+            "local": 50,
+            "empate": 25,
+            "visitante": 25,
+            "mas_2_5": 49,
+            "ambos_marcan": 52,
+            "goles_esperados": {
+              "local": 1.61,
+              "visitante": 1.04
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 11.8
+              },
+              {
+                "resultado": "1-0",
+                "prob": 11.3
+              },
+              {
+                "resultado": "2-1",
+                "prob": 9.5
+              }
+            ]
+          }
         }
       ]
     },
@@ -1063,6 +1129,171 @@
               {
                 "resultado": "0-1",
                 "prob": 9.1
+              }
+            ]
+          }
+        },
+        {
+          "id": 564806,
+          "fecha_utc": "2027-01-03T13:00:00Z",
+          "local": "Villarreal",
+          "visitante": "Sevilla FC",
+          "escudo_local": "https://crests.football-data.org/94.png",
+          "escudo_visitante": "https://crests.football-data.org/559.png",
+          "prob": {
+            "local": 41,
+            "empate": 24,
+            "visitante": 35,
+            "mas_2_5": 59,
+            "ambos_marcan": 61,
+            "goles_esperados": {
+              "local": 1.59,
+              "visitante": 1.47
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 11.0
+              },
+              {
+                "resultado": "2-1",
+                "prob": 8.7
+              },
+              {
+                "resultado": "1-2",
+                "prob": 8.1
+              }
+            ]
+          }
+        },
+        {
+          "id": 564798,
+          "fecha_utc": "2027-01-03T15:15:00Z",
+          "local": "Real Madrid",
+          "visitante": "Getafe",
+          "escudo_local": "https://crests.football-data.org/86.png",
+          "escudo_visitante": "https://crests.football-data.org/82.png",
+          "prob": {
+            "local": 80,
+            "empate": 14,
+            "visitante": 6,
+            "mas_2_5": 56,
+            "ambos_marcan": 37,
+            "goles_esperados": {
+              "local": 2.42,
+              "visitante": 0.52
+            },
+            "marcadores": [
+              {
+                "resultado": "2-0",
+                "prob": 15.4
+              },
+              {
+                "resultado": "1-0",
+                "prob": 12.7
+              },
+              {
+                "resultado": "3-0",
+                "prob": 12.5
+              }
+            ]
+          }
+        },
+        {
+          "id": 564801,
+          "fecha_utc": "2027-01-03T17:30:00Z",
+          "local": "Santander",
+          "visitante": "Athletic",
+          "escudo_local": "https://crests.football-data.org/5335.png",
+          "escudo_visitante": "https://crests.football-data.org/77.png",
+          "prob": {
+            "local": 21,
+            "empate": 21,
+            "visitante": 58,
+            "mas_2_5": 65,
+            "ambos_marcan": 62,
+            "goles_esperados": {
+              "local": 1.22,
+              "visitante": 2.12
+            },
+            "marcadores": [
+              {
+                "resultado": "1-2",
+                "prob": 9.7
+              },
+              {
+                "resultado": "1-1",
+                "prob": 9.2
+              },
+              {
+                "resultado": "0-2",
+                "prob": 8.0
+              }
+            ]
+          }
+        },
+        {
+          "id": 564802,
+          "fecha_utc": "2027-01-03T17:30:00Z",
+          "local": "Málaga",
+          "visitante": "Elche",
+          "escudo_local": "https://crests.football-data.org/84.png",
+          "escudo_visitante": "https://crests.football-data.org/285.png",
+          "prob": {
+            "local": 29,
+            "empate": 24,
+            "visitante": 47,
+            "mas_2_5": 54,
+            "ambos_marcan": 57,
+            "goles_esperados": {
+              "local": 1.22,
+              "visitante": 1.62
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 11.5
+              },
+              {
+                "resultado": "0-1",
+                "prob": 9.4
+              },
+              {
+                "resultado": "1-2",
+                "prob": 9.3
+              }
+            ]
+          }
+        },
+        {
+          "id": 564804,
+          "fecha_utc": "2027-01-03T20:00:00Z",
+          "local": "Celta",
+          "visitante": "Deportivo",
+          "escudo_local": "https://crests.football-data.org/558.png",
+          "escudo_visitante": "https://crests.football-data.org/560.png",
+          "prob": {
+            "local": 38,
+            "empate": 28,
+            "visitante": 34,
+            "mas_2_5": 40,
+            "ambos_marcan": 46,
+            "goles_esperados": {
+              "local": 1.17,
+              "visitante": 1.1
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 13.3
+              },
+              {
+                "resultado": "1-0",
+                "prob": 12.1
+              },
+              {
+                "resultado": "0-1",
+                "prob": 11.3
               }
             ]
           }
