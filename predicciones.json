@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T03:41:42+00:00",
+  "actualizado": "2026-12-25T12:45:39+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -359,7 +359,7 @@
               },
               {
                 "resultado": "1-0",
-                "prob": 13.3
+                "prob": 13.2
               },
               {
                 "resultado": "0-1",
@@ -1094,7 +1094,7 @@
                 "prob": 9.3
               },
               {
-                "resultado": "1-2",
+                "resultado": "1-0",
                 "prob": 7.0
               }
             ]
@@ -1246,7 +1246,7 @@
             "mas_2_5": 54,
             "ambos_marcan": 57,
             "goles_esperados": {
-              "local": 1.22,
+              "local": 1.23,
               "visitante": 1.62
             },
             "marcadores": [
