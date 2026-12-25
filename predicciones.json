@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T22:17:49+00:00",
+  "actualizado": "2026-12-25T03:41:42+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -1294,6 +1294,39 @@
               {
                 "resultado": "0-1",
                 "prob": 11.3
+              }
+            ]
+          }
+        },
+        {
+          "id": 564803,
+          "fecha_utc": "2027-01-04T20:00:00Z",
+          "local": "Real Betis",
+          "visitante": "Alavés",
+          "escudo_local": "https://crests.football-data.org/90.png",
+          "escudo_visitante": "https://crests.football-data.org/263.png",
+          "prob": {
+            "local": 42,
+            "empate": 23,
+            "visitante": 35,
+            "mas_2_5": 63,
+            "ambos_marcan": 64,
+            "goles_esperados": {
+              "local": 1.71,
+              "visitante": 1.53
+            },
+            "marcadores": [
+              {
+                "resultado": "1-1",
+                "prob": 10.2
+              },
+              {
+                "resultado": "2-1",
+                "prob": 8.8
+              },
+              {
+                "resultado": "1-2",
+                "prob": 7.8
               }
             ]
           }
