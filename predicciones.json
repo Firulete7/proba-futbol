@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T12:45:39+00:00",
+  "actualizado": "2026-12-25T22:15:47+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -85,7 +85,7 @@
             "mas_2_5": 40,
             "ambos_marcan": 42,
             "goles_esperados": {
-              "local": 0.77,
+              "local": 0.78,
               "visitante": 1.53
             },
             "marcadores": [
@@ -251,7 +251,7 @@
             "ambos_marcan": 69,
             "goles_esperados": {
               "local": 1.6,
-              "visitante": 2.01
+              "visitante": 2.0
             },
             "marcadores": [
               {
@@ -448,7 +448,7 @@
             "mas_2_5": 44,
             "ambos_marcan": 48,
             "goles_esperados": {
-              "local": 0.94,
+              "local": 0.95,
               "visitante": 1.51
             },
             "marcadores": [
@@ -575,8 +575,8 @@
           "escudo_visitante": "https://crests.football-data.org/bournemouth.png",
           "prob": {
             "local": 35,
-            "empate": 22,
-            "visitante": 43,
+            "empate": 23,
+            "visitante": 42,
             "mas_2_5": 64,
             "ambos_marcan": 65,
             "goles_esperados": {
@@ -1094,7 +1094,7 @@
                 "prob": 9.3
               },
               {
-                "resultado": "1-0",
+                "resultado": "1-2",
                 "prob": 7.0
               }
             ]
@@ -1114,7 +1114,7 @@
             "mas_2_5": 62,
             "ambos_marcan": 56,
             "goles_esperados": {
-              "local": 0.98,
+              "local": 0.99,
               "visitante": 2.19
             },
             "marcadores": [
@@ -1181,7 +1181,7 @@
             "ambos_marcan": 37,
             "goles_esperados": {
               "local": 2.42,
-              "visitante": 0.52
+              "visitante": 0.53
             },
             "marcadores": [
               {
@@ -1194,7 +1194,7 @@
               },
               {
                 "resultado": "3-0",
-                "prob": 12.5
+                "prob": 12.4
               }
             ]
           }
@@ -1207,14 +1207,14 @@
           "escudo_local": "https://crests.football-data.org/5335.png",
           "escudo_visitante": "https://crests.football-data.org/77.png",
           "prob": {
-            "local": 21,
-            "empate": 21,
+            "local": 22,
+            "empate": 20,
             "visitante": 58,
             "mas_2_5": 65,
             "ambos_marcan": 62,
             "goles_esperados": {
               "local": 1.22,
-              "visitante": 2.12
+              "visitante": 2.11
             },
             "marcadores": [
               {
