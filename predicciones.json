@@ -1,241 +1,10 @@
 {
-  "actualizado": "2026-12-30T13:17:55+00:00",
+  "actualizado": "2026-12-30T23:02:23+00:00",
   "ligas": [
     {
       "codigo": "PL",
       "nombre": "Premier League",
       "partidos": [
-        {
-          "id": 560712,
-          "fecha_utc": "2026-12-30T19:30:00Z",
-          "local": "Fulham",
-          "visitante": "Arsenal",
-          "escudo_local": "https://crests.football-data.org/63.png",
-          "escudo_visitante": "https://crests.football-data.org/57.png",
-          "prob": {
-            "local": 19,
-            "empate": 24,
-            "visitante": 57,
-            "mas_2_5": 47,
-            "ambos_marcan": 47,
-            "goles_esperados": {
-              "local": 0.87,
-              "visitante": 1.69
-            },
-            "marcadores": [
-              {
-                "resultado": "0-1",
-                "prob": 13.1
-              },
-              {
-                "resultado": "1-1",
-                "prob": 11.4
-              },
-              {
-                "resultado": "0-2",
-                "prob": 11.1
-              }
-            ]
-          }
-        },
-        {
-          "id": 560713,
-          "fecha_utc": "2026-12-30T19:30:00Z",
-          "local": "Coventry City",
-          "visitante": "Brentford",
-          "escudo_local": "https://crests.football-data.org/1076.png",
-          "escudo_visitante": "https://crests.football-data.org/402.png",
-          "prob": {
-            "local": 19,
-            "empate": 21,
-            "visitante": 60,
-            "mas_2_5": 60,
-            "ambos_marcan": 57,
-            "goles_esperados": {
-              "local": 1.06,
-              "visitante": 2.04
-            },
-            "marcadores": [
-              {
-                "resultado": "1-2",
-                "prob": 9.9
-              },
-              {
-                "resultado": "1-1",
-                "prob": 9.8
-              },
-              {
-                "resultado": "0-2",
-                "prob": 9.4
-              }
-            ]
-          }
-        },
-        {
-          "id": 560715,
-          "fecha_utc": "2026-12-30T19:30:00Z",
-          "local": "Newcastle",
-          "visitante": "Nottingham",
-          "escudo_local": "https://crests.football-data.org/67.png",
-          "escudo_visitante": "https://crests.football-data.org/351.png",
-          "prob": {
-            "local": 52,
-            "empate": 24,
-            "visitante": 24,
-            "mas_2_5": 48,
-            "ambos_marcan": 51,
-            "goles_esperados": {
-              "local": 1.61,
-              "visitante": 1.0
-            },
-            "marcadores": [
-              {
-                "resultado": "1-1",
-                "prob": 11.8
-              },
-              {
-                "resultado": "1-0",
-                "prob": 11.8
-              },
-              {
-                "resultado": "2-1",
-                "prob": 9.5
-              }
-            ]
-          }
-        },
-        {
-          "id": 560717,
-          "fecha_utc": "2026-12-30T19:30:00Z",
-          "local": "Man United",
-          "visitante": "Sunderland",
-          "escudo_local": "https://crests.football-data.org/66.png",
-          "escudo_visitante": "https://crests.football-data.org/71.png",
-          "prob": {
-            "local": 40,
-            "empate": 25,
-            "visitante": 35,
-            "mas_2_5": 55,
-            "ambos_marcan": 58,
-            "goles_esperados": {
-              "local": 1.49,
-              "visitante": 1.38
-            },
-            "marcadores": [
-              {
-                "resultado": "1-1",
-                "prob": 11.7
-              },
-              {
-                "resultado": "2-1",
-                "prob": 8.7
-              },
-              {
-                "resultado": "1-0",
-                "prob": 8.5
-              }
-            ]
-          }
-        },
-        {
-          "id": 560721,
-          "fecha_utc": "2026-12-30T19:30:00Z",
-          "local": "Crystal Palace",
-          "visitante": "Bournemouth",
-          "escudo_local": "https://crests.football-data.org/354.png",
-          "escudo_visitante": "https://crests.football-data.org/bournemouth.png",
-          "prob": {
-            "local": 34,
-            "empate": 23,
-            "visitante": 43,
-            "mas_2_5": 61,
-            "ambos_marcan": 63,
-            "goles_esperados": {
-              "local": 1.47,
-              "visitante": 1.68
-            },
-            "marcadores": [
-              {
-                "resultado": "1-1",
-                "prob": 10.6
-              },
-              {
-                "resultado": "1-2",
-                "prob": 8.9
-              },
-              {
-                "resultado": "2-1",
-                "prob": 7.8
-              }
-            ]
-          }
-        },
-        {
-          "id": 560714,
-          "fecha_utc": "2026-12-30T20:15:00Z",
-          "local": "Aston Villa",
-          "visitante": "Liverpool",
-          "escudo_local": "https://crests.football-data.org/58.png",
-          "escudo_visitante": "https://crests.football-data.org/64.png",
-          "prob": {
-            "local": 46,
-            "empate": 25,
-            "visitante": 29,
-            "mas_2_5": 53,
-            "ambos_marcan": 55,
-            "goles_esperados": {
-              "local": 1.58,
-              "visitante": 1.2
-            },
-            "marcadores": [
-              {
-                "resultado": "1-1",
-                "prob": 11.8
-              },
-              {
-                "resultado": "1-0",
-                "prob": 9.8
-              },
-              {
-                "resultado": "2-1",
-                "prob": 9.3
-              }
-            ]
-          }
-        },
-        {
-          "id": 560718,
-          "fecha_utc": "2026-12-30T20:15:00Z",
-          "local": "Ipswich Town",
-          "visitante": "Chelsea",
-          "escudo_local": "https://crests.football-data.org/349.png",
-          "escudo_visitante": "https://crests.football-data.org/61.png",
-          "prob": {
-            "local": 25,
-            "empate": 21,
-            "visitante": 54,
-            "mas_2_5": 68,
-            "ambos_marcan": 66,
-            "goles_esperados": {
-              "local": 1.37,
-              "visitante": 2.11
-            },
-            "marcadores": [
-              {
-                "resultado": "1-2",
-                "prob": 9.4
-              },
-              {
-                "resultado": "1-1",
-                "prob": 8.9
-              },
-              {
-                "resultado": "0-2",
-                "prob": 6.8
-              }
-            ]
-          }
-        },
         {
           "id": 560724,
           "fecha_utc": "2027-01-01T20:00:00Z",
@@ -244,27 +13,27 @@
           "escudo_local": "https://crests.football-data.org/341.png",
           "escudo_visitante": "https://crests.football-data.org/62.png",
           "prob": {
-            "local": 62,
-            "empate": 23,
-            "visitante": 15,
-            "mas_2_5": 43,
+            "local": 60,
+            "empate": 24,
+            "visitante": 16,
+            "mas_2_5": 42,
             "ambos_marcan": 41,
             "goles_esperados": {
-              "local": 1.71,
-              "visitante": 0.69
+              "local": 1.65,
+              "visitante": 0.72
             },
             "marcadores": [
               {
                 "resultado": "1-0",
-                "prob": 15.4
+                "prob": 15.5
               },
               {
                 "resultado": "2-0",
-                "prob": 13.2
+                "prob": 12.8
               },
               {
                 "resultado": "1-1",
-                "prob": 10.7
+                "prob": 11.1
               }
             ]
           }
@@ -277,27 +46,27 @@
           "escudo_local": "https://crests.football-data.org/397.png",
           "escudo_visitante": "https://crests.football-data.org/66.png",
           "prob": {
-            "local": 76,
-            "empate": 15,
-            "visitante": 9,
-            "mas_2_5": 65,
-            "ambos_marcan": 50,
+            "local": 71,
+            "empate": 17,
+            "visitante": 12,
+            "mas_2_5": 61,
+            "ambos_marcan": 51,
             "goles_esperados": {
-              "local": 2.55,
-              "visitante": 0.78
+              "local": 2.33,
+              "visitante": 0.82
             },
             "marcadores": [
               {
                 "resultado": "2-0",
-                "prob": 11.7
-              },
-              {
-                "resultado": "3-0",
-                "prob": 9.9
+                "prob": 11.6
               },
               {
                 "resultado": "1-0",
-                "prob": 9.1
+                "prob": 10.0
+              },
+              {
+                "resultado": "2-1",
+                "prob": 9.6
               }
             ]
           }
@@ -310,14 +79,14 @@
           "escudo_local": "https://crests.football-data.org/402.png",
           "escudo_visitante": "https://crests.football-data.org/354.png",
           "prob": {
-            "local": 67,
+            "local": 68,
             "empate": 18,
-            "visitante": 15,
+            "visitante": 14,
             "mas_2_5": 67,
-            "ambos_marcan": 59,
+            "ambos_marcan": 58,
             "goles_esperados": {
-              "local": 2.41,
-              "visitante": 1.05
+              "local": 2.42,
+              "visitante": 1.02
             },
             "marcadores": [
               {
@@ -326,11 +95,11 @@
               },
               {
                 "resultado": "2-0",
-                "prob": 9.1
+                "prob": 9.4
               },
               {
                 "resultado": "1-1",
-                "prob": 8.0
+                "prob": 7.9
               }
             ]
           }
@@ -343,27 +112,27 @@
           "escudo_local": "https://crests.football-data.org/57.png",
           "escudo_visitante": "https://crests.football-data.org/349.png",
           "prob": {
-            "local": 72,
+            "local": 73,
             "empate": 17,
-            "visitante": 11,
-            "mas_2_5": 60,
+            "visitante": 10,
+            "mas_2_5": 61,
             "ambos_marcan": 49,
             "goles_esperados": {
-              "local": 2.32,
-              "visitante": 0.79
+              "local": 2.39,
+              "visitante": 0.77
             },
             "marcadores": [
               {
                 "resultado": "2-0",
-                "prob": 12.0
+                "prob": 12.1
               },
               {
                 "resultado": "1-0",
-                "prob": 10.4
+                "prob": 10.2
               },
               {
-                "resultado": "2-1",
-                "prob": 9.5
+                "resultado": "3-0",
+                "prob": 9.7
               }
             ]
           }
@@ -376,14 +145,14 @@
           "escudo_local": "https://crests.football-data.org/71.png",
           "escudo_visitante": "https://crests.football-data.org/322.png",
           "prob": {
-            "local": 35,
+            "local": 31,
             "empate": 28,
-            "visitante": 37,
+            "visitante": 41,
             "mas_2_5": 42,
-            "ambos_marcan": 48,
+            "ambos_marcan": 47,
             "goles_esperados": {
-              "local": 1.16,
-              "visitante": 1.21
+              "local": 1.06,
+              "visitante": 1.28
             },
             "marcadores": [
               {
@@ -392,11 +161,11 @@
               },
               {
                 "resultado": "0-1",
-                "prob": 11.3
+                "prob": 12.3
               },
               {
                 "resultado": "1-0",
-                "prob": 10.8
+                "prob": 10.2
               }
             ]
           }
@@ -409,27 +178,27 @@
           "escudo_local": "https://crests.football-data.org/64.png",
           "escudo_visitante": "https://crests.football-data.org/1076.png",
           "prob": {
-            "local": 66,
-            "empate": 19,
-            "visitante": 15,
-            "mas_2_5": 58,
-            "ambos_marcan": 52,
+            "local": 69,
+            "empate": 18,
+            "visitante": 13,
+            "mas_2_5": 65,
+            "ambos_marcan": 56,
             "goles_esperados": {
-              "local": 2.13,
-              "visitante": 0.89
+              "local": 2.39,
+              "visitante": 0.95
             },
             "marcadores": [
               {
                 "resultado": "2-0",
-                "prob": 11.0
-              },
-              {
-                "resultado": "1-0",
-                "prob": 10.3
+                "prob": 10.1
               },
               {
                 "resultado": "2-1",
-                "prob": 9.9
+                "prob": 9.6
+              },
+              {
+                "resultado": "1-0",
+                "prob": 8.5
               }
             ]
           }
@@ -443,18 +212,18 @@
           "escudo_visitante": "https://crests.football-data.org/63.png",
           "prob": {
             "local": 48,
-            "empate": 27,
-            "visitante": 25,
-            "mas_2_5": 42,
-            "ambos_marcan": 46,
+            "empate": 26,
+            "visitante": 26,
+            "mas_2_5": 43,
+            "ambos_marcan": 48,
             "goles_esperados": {
-              "local": 1.42,
-              "visitante": 0.93
+              "local": 1.44,
+              "visitante": 0.98
             },
             "marcadores": [
               {
                 "resultado": "1-0",
-                "prob": 13.6
+                "prob": 12.8
               },
               {
                 "resultado": "1-1",
@@ -462,7 +231,7 @@
               },
               {
                 "resultado": "2-0",
-                "prob": 9.6
+                "prob": 9.2
               }
             ]
           }
@@ -475,27 +244,27 @@
           "escudo_local": "https://crests.football-data.org/bournemouth.png",
           "escudo_visitante": "https://crests.football-data.org/58.png",
           "prob": {
-            "local": 31,
-            "empate": 25,
-            "visitante": 44,
-            "mas_2_5": 56,
-            "ambos_marcan": 58,
+            "local": 36,
+            "empate": 24,
+            "visitante": 40,
+            "mas_2_5": 59,
+            "ambos_marcan": 61,
             "goles_esperados": {
-              "local": 1.3,
-              "visitante": 1.6
+              "local": 1.48,
+              "visitante": 1.57
             },
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 11.4
+                "prob": 11.0
               },
               {
                 "resultado": "1-2",
-                "prob": 9.2
+                "prob": 8.6
               },
               {
-                "resultado": "0-1",
-                "prob": 8.8
+                "resultado": "2-1",
+                "prob": 8.2
               }
             ]
           }
@@ -508,27 +277,27 @@
           "escudo_local": "https://crests.football-data.org/61.png",
           "escudo_visitante": "https://crests.football-data.org/67.png",
           "prob": {
-            "local": 42,
-            "empate": 23,
-            "visitante": 35,
-            "mas_2_5": 66,
-            "ambos_marcan": 66,
+            "local": 45,
+            "empate": 22,
+            "visitante": 33,
+            "mas_2_5": 67,
+            "ambos_marcan": 67,
             "goles_esperados": {
-              "local": 1.78,
-              "visitante": 1.6
+              "local": 1.88,
+              "visitante": 1.59
             },
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 9.7
+                "prob": 9.3
               },
               {
                 "resultado": "2-1",
-                "prob": 8.6
+                "prob": 8.8
               },
               {
                 "resultado": "1-2",
-                "prob": 7.8
+                "prob": 7.4
               }
             ]
           }
@@ -541,27 +310,27 @@
           "escudo_local": "https://crests.football-data.org/65.png",
           "escudo_visitante": "https://crests.football-data.org/73.png",
           "prob": {
-            "local": 46,
-            "empate": 27,
-            "visitante": 27,
+            "local": 44,
+            "empate": 28,
+            "visitante": 28,
             "mas_2_5": 43,
             "ambos_marcan": 48,
             "goles_esperados": {
-              "local": 1.41,
-              "visitante": 1.0
+              "local": 1.36,
+              "visitante": 1.03
             },
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 12.7
+                "prob": 12.8
               },
               {
                 "resultado": "1-0",
-                "prob": 12.6
+                "prob": 12.4
               },
               {
                 "resultado": "0-1",
-                "prob": 9.0
+                "prob": 9.4
               }
             ]
           }
@@ -574,14 +343,14 @@
           "escudo_local": "https://crests.football-data.org/57.png",
           "escudo_visitante": "https://crests.football-data.org/402.png",
           "prob": {
-            "local": 44,
+            "local": 41,
             "empate": 26,
-            "visitante": 30,
-            "mas_2_5": 47,
-            "ambos_marcan": 52,
+            "visitante": 33,
+            "mas_2_5": 48,
+            "ambos_marcan": 53,
             "goles_esperados": {
-              "local": 1.43,
-              "visitante": 1.14
+              "local": 1.39,
+              "visitante": 1.22
             },
             "marcadores": [
               {
@@ -590,11 +359,11 @@
               },
               {
                 "resultado": "1-0",
-                "prob": 11.0
+                "prob": 10.2
               },
               {
-                "resultado": "2-1",
-                "prob": 8.9
+                "resultado": "0-1",
+                "prob": 9.0
               }
             ]
           }
@@ -607,27 +376,27 @@
           "escudo_local": "https://crests.football-data.org/397.png",
           "escudo_visitante": "https://crests.football-data.org/bournemouth.png",
           "prob": {
-            "local": 64,
-            "empate": 22,
-            "visitante": 14,
-            "mas_2_5": 48,
+            "local": 59,
+            "empate": 24,
+            "visitante": 17,
+            "mas_2_5": 45,
             "ambos_marcan": 44,
             "goles_esperados": {
-              "local": 1.84,
-              "visitante": 0.73
+              "local": 1.68,
+              "visitante": 0.78
             },
             "marcadores": [
               {
                 "resultado": "1-0",
-                "prob": 14.0
+                "prob": 14.3
               },
               {
                 "resultado": "2-0",
-                "prob": 12.9
+                "prob": 12.1
               },
               {
                 "resultado": "1-1",
-                "prob": 10.3
+                "prob": 11.2
               }
             ]
           }
@@ -640,27 +409,27 @@
           "escudo_local": "https://crests.football-data.org/351.png",
           "escudo_visitante": "https://crests.football-data.org/322.png",
           "prob": {
-            "local": 36,
-            "empate": 28,
-            "visitante": 36,
-            "mas_2_5": 43,
-            "ambos_marcan": 49,
+            "local": 35,
+            "empate": 27,
+            "visitante": 38,
+            "mas_2_5": 45,
+            "ambos_marcan": 50,
             "goles_esperados": {
               "local": 1.2,
-              "visitante": 1.2
+              "visitante": 1.26
             },
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 13.1
+                "prob": 12.9
               },
               {
                 "resultado": "0-1",
-                "prob": 10.9
+                "prob": 10.7
               },
               {
                 "resultado": "1-0",
-                "prob": 10.9
+                "prob": 10.2
               }
             ]
           }
@@ -673,27 +442,27 @@
           "escudo_local": "https://crests.football-data.org/62.png",
           "escudo_visitante": "https://crests.football-data.org/58.png",
           "prob": {
-            "local": 24,
+            "local": 26,
             "empate": 24,
-            "visitante": 52,
-            "mas_2_5": 53,
-            "ambos_marcan": 55,
+            "visitante": 50,
+            "mas_2_5": 58,
+            "ambos_marcan": 58,
             "goles_esperados": {
-              "local": 1.1,
-              "visitante": 1.72
+              "local": 1.22,
+              "visitante": 1.78
             },
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 11.3
-              },
-              {
-                "resultado": "0-1",
-                "prob": 10.3
+                "prob": 10.8
               },
               {
                 "resultado": "1-2",
-                "prob": 9.7
+                "prob": 9.6
+              },
+              {
+                "resultado": "0-1",
+                "prob": 8.9
               }
             ]
           }
@@ -706,27 +475,27 @@
           "escudo_local": "https://crests.football-data.org/71.png",
           "escudo_visitante": "https://crests.football-data.org/64.png",
           "prob": {
-            "local": 28,
-            "empate": 28,
-            "visitante": 44,
-            "mas_2_5": 40,
-            "ambos_marcan": 45,
+            "local": 23,
+            "empate": 26,
+            "visitante": 51,
+            "mas_2_5": 45,
+            "ambos_marcan": 48,
             "goles_esperados": {
-              "local": 0.98,
-              "visitante": 1.29
+              "local": 0.93,
+              "visitante": 1.54
             },
             "marcadores": [
               {
                 "resultado": "0-1",
-                "prob": 13.3
+                "prob": 13.0
               },
               {
                 "resultado": "1-1",
-                "prob": 13.1
+                "prob": 12.1
               },
               {
-                "resultado": "0-0",
-                "prob": 10.3
+                "resultado": "0-2",
+                "prob": 10.0
               }
             ]
           }
@@ -739,27 +508,27 @@
           "escudo_local": "https://crests.football-data.org/63.png",
           "escudo_visitante": "https://crests.football-data.org/73.png",
           "prob": {
-            "local": 26,
+            "local": 24,
             "empate": 29,
-            "visitante": 45,
-            "mas_2_5": 35,
+            "visitante": 47,
+            "mas_2_5": 36,
             "ambos_marcan": 41,
             "goles_esperados": {
-              "local": 0.86,
-              "visitante": 1.24
+              "local": 0.83,
+              "visitante": 1.29
             },
             "marcadores": [
               {
                 "resultado": "0-1",
-                "prob": 15.2
+                "prob": 15.4
               },
               {
                 "resultado": "1-1",
-                "prob": 13.1
+                "prob": 12.9
               },
               {
                 "resultado": "0-0",
-                "prob": 12.3
+                "prob": 12.0
               }
             ]
           }
@@ -772,27 +541,27 @@
           "escudo_local": "https://crests.football-data.org/354.png",
           "escudo_visitante": "https://crests.football-data.org/61.png",
           "prob": {
-            "local": 30,
-            "empate": 21,
-            "visitante": 49,
-            "mas_2_5": 77,
-            "ambos_marcan": 74,
+            "local": 23,
+            "empate": 19,
+            "visitante": 58,
+            "mas_2_5": 76,
+            "ambos_marcan": 72,
             "goles_esperados": {
-              "local": 1.77,
-              "visitante": 2.26
+              "local": 1.53,
+              "visitante": 2.48
             },
             "marcadores": [
               {
                 "resultado": "1-2",
-                "prob": 8.1
+                "prob": 8.6
+              },
+              {
+                "resultado": "1-3",
+                "prob": 7.1
               },
               {
                 "resultado": "1-1",
-                "prob": 7.1
-              },
-              {
-                "resultado": "2-2",
-                "prob": 7.1
+                "prob": 6.9
               }
             ]
           }
@@ -805,14 +574,14 @@
           "escudo_local": "https://crests.football-data.org/349.png",
           "escudo_visitante": "https://crests.football-data.org/1076.png",
           "prob": {
-            "local": 43,
-            "empate": 23,
-            "visitante": 34,
-            "mas_2_5": 60,
-            "ambos_marcan": 62,
+            "local": 38,
+            "empate": 24,
+            "visitante": 38,
+            "mas_2_5": 61,
+            "ambos_marcan": 63,
             "goles_esperados": {
-              "local": 1.67,
-              "visitante": 1.46
+              "local": 1.57,
+              "visitante": 1.57
             },
             "marcadores": [
               {
@@ -820,12 +589,12 @@
                 "prob": 10.7
               },
               {
-                "resultado": "2-1",
-                "prob": 8.9
+                "resultado": "1-2",
+                "prob": 8.4
               },
               {
-                "resultado": "1-2",
-                "prob": 7.8
+                "resultado": "2-1",
+                "prob": 8.3
               }
             ]
           }
@@ -838,27 +607,27 @@
           "escudo_local": "https://crests.football-data.org/341.png",
           "escudo_visitante": "https://crests.football-data.org/65.png",
           "prob": {
-            "local": 48,
-            "empate": 25,
-            "visitante": 27,
-            "mas_2_5": 48,
+            "local": 46,
+            "empate": 26,
+            "visitante": 28,
+            "mas_2_5": 47,
             "ambos_marcan": 51,
             "goles_esperados": {
-              "local": 1.52,
-              "visitante": 1.07
+              "local": 1.46,
+              "visitante": 1.1
             },
             "marcadores": [
               {
                 "resultado": "1-1",
-                "prob": 12.2
+                "prob": 12.4
               },
               {
                 "resultado": "1-0",
-                "prob": 11.5
+                "prob": 11.3
               },
               {
                 "resultado": "2-1",
-                "prob": 9.3
+                "prob": 9.1
               }
             ]
           }
@@ -871,14 +640,14 @@
           "escudo_local": "https://crests.football-data.org/66.png",
           "escudo_visitante": "https://crests.football-data.org/67.png",
           "prob": {
-            "local": 29,
+            "local": 30,
             "empate": 23,
-            "visitante": 48,
+            "visitante": 47,
             "mas_2_5": 63,
-            "ambos_marcan": 63,
+            "ambos_marcan": 64,
             "goles_esperados": {
-              "local": 1.4,
-              "visitante": 1.85
+              "local": 1.42,
+              "visitante": 1.83
             },
             "marcadores": [
               {
@@ -887,10 +656,10 @@
               },
               {
                 "resultado": "1-2",
-                "prob": 9.3
+                "prob": 9.2
               },
               {
-                "resultado": "0-1",
+                "resultado": "2-1",
                 "prob": 7.2
               }
             ]
@@ -913,7 +682,7 @@
             "local": 22,
             "empate": 20,
             "visitante": 58,
-            "mas_2_5": 66,
+            "mas_2_5": 65,
             "ambos_marcan": 63,
             "goles_esperados": {
               "local": 1.24,
@@ -982,7 +751,7 @@
             "mas_2_5": 64,
             "ambos_marcan": 64,
             "goles_esperados": {
-              "local": 1.87,
+              "local": 1.86,
               "visitante": 1.42
             },
             "marcadores": [
@@ -1079,9 +848,9 @@
             "empate": 15,
             "visitante": 6,
             "mas_2_5": 56,
-            "ambos_marcan": 37,
+            "ambos_marcan": 38,
             "goles_esperados": {
-              "local": 2.42,
+              "local": 2.41,
               "visitante": 0.53
             },
             "marcadores": [
@@ -1095,7 +864,7 @@
               },
               {
                 "resultado": "3-0",
-                "prob": 12.4
+                "prob": 12.3
               }
             ]
           }
@@ -1142,8 +911,8 @@
           "escudo_visitante": "https://crests.football-data.org/285.png",
           "prob": {
             "local": 29,
-            "empate": 24,
-            "visitante": 47,
+            "empate": 25,
+            "visitante": 46,
             "mas_2_5": 54,
             "ambos_marcan": 57,
             "goles_esperados": {
@@ -1273,8 +1042,8 @@
           "escudo_local": "https://crests.football-data.org/78.png",
           "escudo_visitante": "https://crests.football-data.org/5335.png",
           "prob": {
-            "local": 69,
-            "empate": 16,
+            "local": 68,
+            "empate": 17,
             "visitante": 15,
             "mas_2_5": 76,
             "ambos_marcan": 67,
@@ -1346,7 +1115,7 @@
             "ambos_marcan": 53,
             "goles_esperados": {
               "local": 2.68,
-              "visitante": 0.83
+              "visitante": 0.84
             },
             "marcadores": [
               {
