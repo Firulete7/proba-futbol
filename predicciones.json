@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T04:06:28+00:00",
+  "actualizado": "2026-12-31T13:36:51+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -528,7 +528,7 @@
               },
               {
                 "resultado": "0-0",
-                "prob": 12.0
+                "prob": 11.9
               }
             ]
           }
@@ -580,8 +580,8 @@
             "mas_2_5": 61,
             "ambos_marcan": 63,
             "goles_esperados": {
-              "local": 1.57,
-              "visitante": 1.57
+              "local": 1.56,
+              "visitante": 1.58
             },
             "marcadores": [
               {
@@ -751,7 +751,7 @@
             "mas_2_5": 64,
             "ambos_marcan": 64,
             "goles_esperados": {
-              "local": 1.86,
+              "local": 1.87,
               "visitante": 1.42
             },
             "marcadores": [
@@ -911,8 +911,8 @@
           "escudo_visitante": "https://crests.football-data.org/285.png",
           "prob": {
             "local": 29,
-            "empate": 25,
-            "visitante": 46,
+            "empate": 24,
+            "visitante": 47,
             "mas_2_5": 54,
             "ambos_marcan": 57,
             "goles_esperados": {
@@ -1114,7 +1114,7 @@
             "mas_2_5": 68,
             "ambos_marcan": 53,
             "goles_esperados": {
-              "local": 2.68,
+              "local": 2.67,
               "visitante": 0.84
             },
             "marcadores": [
@@ -1124,7 +1124,7 @@
               },
               {
                 "resultado": "3-0",
-                "prob": 9.6
+                "prob": 9.5
               },
               {
                 "resultado": "2-1",
@@ -1280,7 +1280,7 @@
             "ambos_marcan": 59,
             "goles_esperados": {
               "local": 0.94,
-              "visitante": 3.43
+              "visitante": 3.44
             },
             "marcadores": [
               {
