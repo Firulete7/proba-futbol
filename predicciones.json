@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T13:36:51+00:00",
+  "actualizado": "2026-12-31T22:54:47+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -151,7 +151,7 @@
             "mas_2_5": 42,
             "ambos_marcan": 47,
             "goles_esperados": {
-              "local": 1.06,
+              "local": 1.07,
               "visitante": 1.28
             },
             "marcadores": [
@@ -214,7 +214,7 @@
             "local": 48,
             "empate": 26,
             "visitante": 26,
-            "mas_2_5": 43,
+            "mas_2_5": 44,
             "ambos_marcan": 48,
             "goles_esperados": {
               "local": 1.44,
@@ -392,7 +392,7 @@
               },
               {
                 "resultado": "2-0",
-                "prob": 12.1
+                "prob": 12.0
               },
               {
                 "resultado": "1-1",
@@ -449,7 +449,7 @@
             "ambos_marcan": 58,
             "goles_esperados": {
               "local": 1.22,
-              "visitante": 1.78
+              "visitante": 1.77
             },
             "marcadores": [
               {
@@ -481,7 +481,7 @@
             "mas_2_5": 45,
             "ambos_marcan": 48,
             "goles_esperados": {
-              "local": 0.93,
+              "local": 0.94,
               "visitante": 1.54
             },
             "marcadores": [
@@ -514,7 +514,7 @@
             "mas_2_5": 36,
             "ambos_marcan": 41,
             "goles_esperados": {
-              "local": 0.83,
+              "local": 0.84,
               "visitante": 1.29
             },
             "marcadores": [
@@ -580,8 +580,8 @@
             "mas_2_5": 61,
             "ambos_marcan": 63,
             "goles_esperados": {
-              "local": 1.56,
-              "visitante": 1.58
+              "local": 1.57,
+              "visitante": 1.57
             },
             "marcadores": [
               {
@@ -594,7 +594,7 @@
               },
               {
                 "resultado": "2-1",
-                "prob": 8.3
+                "prob": 8.4
               }
             ]
           }
@@ -751,7 +751,7 @@
             "mas_2_5": 64,
             "ambos_marcan": 64,
             "goles_esperados": {
-              "local": 1.87,
+              "local": 1.86,
               "visitante": 1.42
             },
             "marcadores": [
@@ -911,8 +911,8 @@
           "escudo_visitante": "https://crests.football-data.org/285.png",
           "prob": {
             "local": 29,
-            "empate": 24,
-            "visitante": 47,
+            "empate": 25,
+            "visitante": 46,
             "mas_2_5": 54,
             "ambos_marcan": 57,
             "goles_esperados": {
@@ -950,7 +950,7 @@
             "ambos_marcan": 46,
             "goles_esperados": {
               "local": 1.18,
-              "visitante": 1.1
+              "visitante": 1.11
             },
             "marcadores": [
               {
@@ -963,7 +963,7 @@
               },
               {
                 "resultado": "0-1",
-                "prob": 11.3
+                "prob": 11.2
               }
             ]
           }
@@ -1021,7 +1021,7 @@
             "marcadores": [
               {
                 "resultado": "1-0",
-                "prob": 15.8
+                "prob": 15.7
               },
               {
                 "resultado": "0-0",
@@ -1054,7 +1054,7 @@
             "marcadores": [
               {
                 "resultado": "2-1",
-                "prob": 8.6
+                "prob": 8.7
               },
               {
                 "resultado": "3-1",
@@ -1128,7 +1128,7 @@
               },
               {
                 "resultado": "2-1",
-                "prob": 8.9
+                "prob": 9.0
               }
             ]
           }
@@ -1280,12 +1280,12 @@
             "ambos_marcan": 59,
             "goles_esperados": {
               "local": 0.94,
-              "visitante": 3.44
+              "visitante": 3.43
             },
             "marcadores": [
               {
                 "resultado": "0-3",
-                "prob": 8.6
+                "prob": 8.5
               },
               {
                 "resultado": "1-3",
