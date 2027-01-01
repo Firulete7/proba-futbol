@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:05:04+00:00",
+  "actualizado": "2027-01-01T22:58:10+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -29,7 +29,7 @@
               },
               {
                 "resultado": "2-0",
-                "prob": 12.8
+                "prob": 12.7
               },
               {
                 "resultado": "1-1",
@@ -132,7 +132,7 @@
               },
               {
                 "resultado": "3-0",
-                "prob": 9.7
+                "prob": 9.6
               }
             ]
           }
@@ -293,7 +293,7 @@
               },
               {
                 "resultado": "2-1",
-                "prob": 8.7
+                "prob": 8.8
               },
               {
                 "resultado": "1-2",
@@ -317,7 +317,7 @@
             "ambos_marcan": 48,
             "goles_esperados": {
               "local": 1.36,
-              "visitante": 1.03
+              "visitante": 1.04
             },
             "marcadores": [
               {
@@ -580,8 +580,8 @@
             "mas_2_5": 61,
             "ambos_marcan": 63,
             "goles_esperados": {
-              "local": 1.56,
-              "visitante": 1.58
+              "local": 1.57,
+              "visitante": 1.57
             },
             "marcadores": [
               {
@@ -594,7 +594,7 @@
               },
               {
                 "resultado": "2-1",
-                "prob": 8.3
+                "prob": 8.4
               }
             ]
           }
@@ -613,7 +613,7 @@
             "mas_2_5": 47,
             "ambos_marcan": 51,
             "goles_esperados": {
-              "local": 1.47,
+              "local": 1.46,
               "visitante": 1.1
             },
             "marcadores": [
@@ -1223,7 +1223,7 @@
               },
               {
                 "resultado": "1-0",
-                "prob": 10.3
+                "prob": 10.2
               },
               {
                 "resultado": "2-1",
@@ -1273,14 +1273,14 @@
           "escudo_local": "https://crests.football-data.org/79.png",
           "escudo_visitante": "https://crests.football-data.org/81.png",
           "prob": {
-            "local": 6,
-            "empate": 11,
+            "local": 7,
+            "empate": 10,
             "visitante": 83,
             "mas_2_5": 81,
             "ambos_marcan": 59,
             "goles_esperados": {
-              "local": 0.94,
-              "visitante": 3.43
+              "local": 0.95,
+              "visitante": 3.42
             },
             "marcadores": [
               {
