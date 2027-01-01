@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T22:54:47+00:00",
+  "actualizado": "2027-01-01T04:24:27+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -1294,6 +1294,39 @@
               {
                 "resultado": "0-2",
                 "prob": 7.5
+              }
+            ]
+          }
+        },
+        {
+          "id": 564815,
+          "fecha_utc": "2027-01-11T20:00:00Z",
+          "local": "Sevilla FC",
+          "visitante": "Celta",
+          "escudo_local": "https://crests.football-data.org/559.png",
+          "escudo_visitante": "https://crests.football-data.org/558.png",
+          "prob": {
+            "local": 58,
+            "empate": 23,
+            "visitante": 19,
+            "mas_2_5": 50,
+            "ambos_marcan": 49,
+            "goles_esperados": {
+              "local": 1.78,
+              "visitante": 0.9
+            },
+            "marcadores": [
+              {
+                "resultado": "1-0",
+                "prob": 12.2
+              },
+              {
+                "resultado": "1-1",
+                "prob": 11.0
+              },
+              {
+                "resultado": "2-0",
+                "prob": 10.9
               }
             ]
           }
