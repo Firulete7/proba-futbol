@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T04:24:27+00:00",
+  "actualizado": "2027-01-01T14:05:04+00:00",
   "ligas": [
     {
       "codigo": "PL",
@@ -25,7 +25,7 @@
             "marcadores": [
               {
                 "resultado": "1-0",
-                "prob": 15.5
+                "prob": 15.4
               },
               {
                 "resultado": "2-0",
@@ -52,8 +52,8 @@
             "mas_2_5": 61,
             "ambos_marcan": 51,
             "goles_esperados": {
-              "local": 2.33,
-              "visitante": 0.82
+              "local": 2.32,
+              "visitante": 0.83
             },
             "marcadores": [
               {
@@ -293,7 +293,7 @@
               },
               {
                 "resultado": "2-1",
-                "prob": 8.8
+                "prob": 8.7
               },
               {
                 "resultado": "1-2",
@@ -548,7 +548,7 @@
             "ambos_marcan": 72,
             "goles_esperados": {
               "local": 1.53,
-              "visitante": 2.48
+              "visitante": 2.47
             },
             "marcadores": [
               {
@@ -580,8 +580,8 @@
             "mas_2_5": 61,
             "ambos_marcan": 63,
             "goles_esperados": {
-              "local": 1.57,
-              "visitante": 1.57
+              "local": 1.56,
+              "visitante": 1.58
             },
             "marcadores": [
               {
@@ -594,7 +594,7 @@
               },
               {
                 "resultado": "2-1",
-                "prob": 8.4
+                "prob": 8.3
               }
             ]
           }
@@ -613,7 +613,7 @@
             "mas_2_5": 47,
             "ambos_marcan": 51,
             "goles_esperados": {
-              "local": 1.46,
+              "local": 1.47,
               "visitante": 1.1
             },
             "marcadores": [
@@ -878,13 +878,13 @@
           "escudo_visitante": "https://crests.football-data.org/77.png",
           "prob": {
             "local": 22,
-            "empate": 20,
-            "visitante": 58,
+            "empate": 21,
+            "visitante": 57,
             "mas_2_5": 65,
             "ambos_marcan": 62,
             "goles_esperados": {
               "local": 1.23,
-              "visitante": 2.11
+              "visitante": 2.1
             },
             "marcadores": [
               {
